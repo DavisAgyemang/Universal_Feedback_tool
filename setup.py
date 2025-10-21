@@ -5,7 +5,8 @@ setup(
     version='0.1.0',
     packages=find_packages(),
     description='A package that uses pandas and Azure data tables.',
-    author='Your Name',
+    author='DavisAgyemang',
+    url='https://github.com/DavisAgyemang/Universal_Feedback_tool',
 
     # 🔑 KEY SECTION: Dependencies
     install_requires=[
